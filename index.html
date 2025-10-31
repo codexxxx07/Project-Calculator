@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="calculator-heading"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M320-240h60v-80h80v-60h-80v-80h-60v80h-80v60h80v80Zm200-30h200v-60H520v60Zm0-100h200v-60H520v60Zm44-152 56-56 56 56 42-42-56-58 56-56-42-42-56 56-56-56-42 42 56 56-56 58 42 42Zm-314-70h200v-60H250v60Zm-50 472q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Zm0-560v560-560Z"/></svg>Simple Calculator</h1>
+    <div id="calculator">
+        <input type="text" id="display" readonly>
+        <div class="button-container">
+            <button class="button" onclick="clean()">c</button>
+            <button class="button" onclick="one()">1</button>
+            <button class="button" onclick="two()">2</button>
+            <button class="button" onclick="add()">+</button>
+            <button class="button" onclick="three()">3</button>
+            <button class="button" onclick="four()">4</button>
+            <button class="button" onclick="sub()">-</button>
+            <button class="button" onclick="five()">5</button>
+            <button class="button" onclick="six()">6</button>
+            <button class="button" onclick="mul()">*</button>
+            <button class="button" onclick="seven()">7</button>
+            <button class="button" onclick="eight()">8</button>
+            <button class="button" onclick="div()">/</button>
+            <button class="button" onclick="equal()">=</button>
+            <button class="button" onclick="nine()">9</button>
+            <button class="button" onclick="zero()">0</button>
+            <button class="button" onclick="dot()">.</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
